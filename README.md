@@ -1,19 +1,19 @@
-# Goblin Hwatu
+# Dokkaebi Hwatu
 
-**Goblin Hwatu** is a casual card game that blends the familiar fun of traditional Hwatu with the mysterious charm of goblin folklore.
+**Dokkaebi Hwatu** is a casual card game that blends the familiar fun of traditional Hwatu with the mysterious charm of Dokkaebi folklore.
 
 Every card you choose can shift the flow of the game, and every small decision can lead to a dramatic turn. The rules are easy to approach, but the more you play, the deeper the strategy becomes.
 
 ## About the Game
 
-Goblin Hwatu is designed to deliver a light, engaging card game experience.
+Dokkaebi Hwatu is designed to deliver a light, engaging card game experience.
 
-It keeps the approachable appeal of traditional Hwatu while adding its own unique atmosphere, visual identity, and playful goblin-themed personality.
+It keeps the approachable appeal of traditional Hwatu while adding its own unique atmosphere, visual identity, and playful Dokkaebi-themed personality.
 
 ## Key Features
 
 - **A Familiar Yet Fresh Hwatu Experience**  
-  Enjoy the classic fun of Hwatu with a distinctive goblin-inspired twist.
+  Enjoy the classic fun of Hwatu with a distinctive Dokkaebi-inspired twist.
 
 - **Easy to Start, Fun to Master**  
   Jump into a game quickly without complicated preparation.
@@ -21,8 +21,8 @@ It keeps the approachable appeal of traditional Hwatu while adding its own uniqu
 - **Strategic Choices in Every Round**  
   Read the board, choose your timing, and turn the match in your favor.
 
-- **A Distinctive Goblin Theme**  
-  Experience a playful atmosphere shaped by the charm and mystery of goblin folklore.
+- **A Distinctive Dokkaebi Theme**  
+  Experience a playful atmosphere shaped by the charm and mystery of Dokkaebi folklore.
 
 ## Recommended For
 
@@ -33,9 +33,9 @@ It keeps the approachable appeal of traditional Hwatu while adding its own uniqu
 
 ## The Experience
 
-Goblin Hwatu aims to be more than a simple card-matching game.
+Dokkaebi Hwatu aims to be more than a simple card-matching game.
 
-Each round brings a new flow, new choices, and new chances to change the outcome. With familiar Hwatu gameplay and a unique goblin-themed identity, it offers a playful experience that feels both classic and new.
+Each round brings a new flow, new choices, and new chances to change the outcome. With familiar Hwatu gameplay and a unique Dokkaebi-themed identity, it offers a playful experience that feels both classic and new.
 
 **Change the flow with a single card, and turn the game around with one bold choice.**
 
