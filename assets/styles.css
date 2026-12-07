@@ -220,7 +220,7 @@ main,
 
 .game-cards {
   display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 1.25rem;
 }
 
@@ -612,6 +612,165 @@ main,
   font-weight: 850;
 }
 
+.game-card--popupa .card-media,
+.popupa-art {
+  background:
+    radial-gradient(circle at 15% 20%, rgba(255, 128, 176, 0.45), transparent 60%),
+    radial-gradient(circle at 90% 90%, rgba(88, 214, 180, 0.4), transparent 60%),
+    linear-gradient(160deg, #cfe9ff, #eadfff);
+}
+
+.game-card--popupa .card-media img {
+  position: absolute;
+  object-fit: contain;
+}
+
+.game-card--popupa .card-media .popupa-logo {
+  left: 3%;
+  top: 22%;
+  width: 66%;
+  height: 56%;
+}
+
+.game-card--popupa .card-media .popupa-mascot {
+  right: -6%;
+  bottom: 0;
+  width: 44%;
+  height: 94%;
+}
+
+.game-detail--popupa {
+  color: #462e6e;
+}
+
+.game-detail--popupa .detail-hero {
+  background: linear-gradient(140deg, #fffbf5 0 50%, #ffe3ee 100%);
+}
+
+.game-detail--popupa .eyebrow,
+.game-detail--popupa .text-link {
+  color: #6f549f;
+}
+
+.popupa-art {
+  display: grid;
+  justify-items: center;
+  padding: clamp(1rem, 3vw, 2rem);
+  border-radius: 18px;
+}
+
+.popupa-art .popupa-logo {
+  width: 100%;
+}
+
+.popupa-art .popupa-mascot {
+  width: min(70%, 360px);
+}
+
+.no-gambling {
+  display: inline-block;
+  margin: 1.4rem 0 0;
+  padding: 0.55rem 0.9rem;
+  border: 2px solid #ff80b0;
+  border-radius: 12px;
+  background: #fff;
+  font-weight: 800;
+}
+
+.game-detail--popupa .detail-copy > .no-gambling {
+  color: #462e6e;
+}
+
+.coming-soon {
+  padding: 0.75rem 1.2rem;
+  border-radius: 12px;
+  color: #fff;
+  background: #462e6e;
+  font-weight: 800;
+}
+
+.popupa-section {
+  padding-top: clamp(5rem, 9vw, 8rem);
+}
+
+.shot-note {
+  margin: 0.75rem 0 0;
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+.mode-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1.25rem;
+}
+
+.mode-card {
+  flex: 0 1 calc((100% - 2.5rem) / 3);
+  padding: clamp(1rem, 2.5vw, 1.5rem);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--surface);
+}
+
+.mode-shot {
+  width: 100%;
+  height: auto;
+  border-radius: 16px;
+}
+
+.mode-title {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  margin-top: 1rem;
+}
+
+.mode-title h4 {
+  margin: 0;
+  font-size: 1.35rem;
+  letter-spacing: -0.03em;
+}
+
+.mode-icon {
+  flex: none;
+  width: 3rem;
+  height: 3rem;
+  object-fit: contain;
+}
+
+.mode-icon--text {
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  color: #fff;
+  background: #ffa24a;
+  font-size: 1.5rem;
+  font-weight: 900;
+}
+
+.mode-card p {
+  margin: 0.6rem 0 0;
+  color: var(--muted);
+}
+
+.game-detail--popupa .feature-number {
+  background: #a080ff;
+}
+
+.game-detail--popupa .feature-grid section {
+  min-height: auto;
+}
+
+@media (min-width: 561px) {
+  .screenshot-row.screenshot-row--three img {
+    width: min(31%, 320px);
+    height: auto;
+    align-self: flex-start;
+  }
+}
+
 .site-footer {
   display: grid;
   grid-template-columns: 1fr auto auto;
@@ -663,6 +822,10 @@ main,
     max-height: 650px;
     object-fit: cover;
     object-position: center 25%;
+  }
+
+  .mode-card {
+    flex-basis: calc((100% - 1.25rem) / 2);
   }
 
   .editorial-grid figure {
@@ -730,6 +893,15 @@ main,
 
   .feature-grid section {
     min-height: auto;
+  }
+
+  .mode-card {
+    flex-basis: 100%;
+  }
+
+  .mode-shot {
+    max-width: 300px;
+    margin-inline: auto;
   }
 
   .screenshot-row {

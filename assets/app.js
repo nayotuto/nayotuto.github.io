@@ -2,7 +2,7 @@
   const DEFAULT_LANGUAGE = "en";
   const DEFAULT_GAME = "cat-puzzle-pang";
   const validLanguages = new Set(["en", "ko"]);
-  const validGames = new Set(["cat-puzzle-pang", "dokkaebi-hwatu"]);
+  const validGames = new Set(["cat-puzzle-pang", "dokkaebi-hwatu", "popupa"]);
   const languageButtons = document.querySelectorAll("[data-language-button]");
   const gameButtons = document.querySelectorAll("[data-game-button]");
   const gameDetails = document.querySelectorAll("[data-game-detail]");
@@ -11,11 +11,11 @@
   const pageMetadata = {
     en: {
       title: "Nayo Studio | Games",
-      description: "Discover Nayo Studio games: Cat Puzzle Pang and Dokkaebi Hwatu.",
+      description: "Discover Nayo Studio games: Cat Puzzle Pang, Dokkaebi Hwatu and PoPuPa.",
     },
     ko: {
       title: "Nayo Studio | 게임",
-      description: "Nayo Studio의 게임, 캣퍼즐팡과 도깨비 화투를 만나보세요.",
+      description: "Nayo Studio의 게임, 캣퍼즐팡, 도깨비 화투, 포퍼파를 만나보세요.",
     },
   };
 
